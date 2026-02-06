@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">projet</string>
+    <!-- Remplacez la valeur ci-dessous par votre vrai Web Client ID OAuth 2.0 (Google Cloud Console) -->
+    <string name="google_web_client_id">YOUR_WEB_CLIENT_ID</string>
+</resources>
